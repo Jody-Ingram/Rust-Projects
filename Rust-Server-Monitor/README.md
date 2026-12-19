@@ -2,6 +2,10 @@
 
 Portable Windows x64 process monitor derived from Rust PC Monitor. Launch Rust Server Monitor.exe on the VM. No installation, Rust runtime, network connection, service installation or automatic elevation required. The executable is unsigned. Follow your software approval process before production use.
 
+![Rust Server Monitor](images/preview.png)
+
+![Rust App Usage](images/resourceusage.png)
+
 ## Find a spike
 
 1. Start before the incident. The first second establishes CPU baselines. Charts show the latest 60 samples. A 1-second timer is approximate.
